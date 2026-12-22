@@ -1,0 +1,20 @@
+{
+  "name": "wangsuhyeon10-skills",
+  "interface": {
+    "displayName": "왕수현 스킬"
+  },
+  "plugins": [
+    {
+      "name": "korean-history-lecture",
+      "source": {
+        "source": "local",
+        "path": "./plugins/korean-history-lecture"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

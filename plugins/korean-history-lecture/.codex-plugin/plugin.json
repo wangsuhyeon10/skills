@@ -1,0 +1,11 @@
+{
+  "version": "1.0.0",
+  "name": "korean-history-lecture",
+  "skills": "./skills/",
+  "repository": "https://github.com/wangsuhyeon10/skills",
+  "description": "Build Korean history lecture slides and editable multimedia presentations.",
+  "interface": {
+    "displayName": "한국사 강의자료",
+    "shortDescription": "교과서 기반 한국사 PPT와 강의 유형별 자료 제작"
+  }
+}
